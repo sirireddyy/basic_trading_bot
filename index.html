@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Basic Trading Bot</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      background: #f5f7fa;
+      color: #333;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    h1 {
+      color: #2c3e50;
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+    h2 {
+      color: #34495e;
+      margin-top: 40px;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #2980b9;
+      padding-bottom: 5px;
+    }
+    p {
+      font-size: 1.1rem;
+    }
+    ul {
+      list-style: inside disc;
+      margin-left: 20px;
+    }
+    code {
+      background: #272822;
+      color: #f8f8f2;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-family: monospace;
+      font-size: 1rem;
+    }
+    pre {
+      background: #272822;
+      color: #f8f8f2;
+      padding: 15px;
+      border-radius: 6px;
+      overflow-x: auto;
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+    a {
+      color: #2980b9;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      margin: 60px 0 20px 0;
+      font-size: 0.9rem;
+      color: #777;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgb(0 0 0 / 0.1);
+      margin: 20px 0;
+    }
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 15px rgb(0 0 0 / 0.1);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Basic Trading Bot</h1>
+      <p><strong>Created by sirireddyy</strong></p>
+      <p>A simple offline Python trading bot simulation for buying and selling Bitcoin (BTC).</p>
+    </header>
+
+    <section>
+      <h2>About the Project</h2>
+      <p>This Python project simulates a basic cryptocurrency trading bot running in the command line. It allows users to buy and sell Bitcoin with a starting USD balance, tracking BTC and USD amounts.</p>
+      <p>The bot accepts commands like <code>buy &lt;amount&gt;</code> and <code>sell &lt;amount&gt;</code> and simulates trades at a fixed BTC price.</p>
+    </section>
+
+    <section>
+      <h2>Features</h2>
+      <ul>
+        <li>Command line interface for simple buy/sell commands</li>
+        <li>Starting balance management in USD and BTC</li>
+        <li>Displays current BTC price and portfolio value</li>
+        <li>Basic input validation and balance checks</li>
+        <li>Offline simulation — no live price API calls</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How to Use</h2>
+      <p>Run the bot from your terminal/command prompt:</p>
+      <pre>python basic_trading_bot.py</pre>
+      <p>Once running, you can enter commands like:</p>
+      <ul>
+        <li><code>buy 0.1</code> — Buy 0.1 BTC (if you have enough USD)</li>
+        <li><code>sell 0.05</code> — Sell 0.05 BTC (if you have enough BTC)</li>
+        <li><code>quit</code> — Exit the bot</li>
+      </ul>
+      <p>The bot will display your USD and BTC balances after each action.</p>
+    </section>
+
+    <section>
+      <h2>Sample Session</h2>
+      <img src="sample-session.png" alt="Sample trading bot session screenshot" />
+    </section>
+
+    <section>
+      <h2>Source Code</h2>
+      <p>View or clone the full source code on GitHub:</p>
+      <p><a href="https://github.com/sirireddyy/basic_trading_bot" target="_blank">https://github.com/sirireddyy/basic_trading_bot</a></p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>If you have questions or want to connect, feel free to reach out:</p>
+      <ul>
+        <li>Email: <a href="mailto:saisirireddy27@gmail.com">saisirireddy27@gmail.com</a></li>
+        <li>GitHub: <a href="https://github.com/sirireddyy" target="_blank">github.com/sirireddyy</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2025 sirireddyy
+    </footer>
+  </div>
+</body>
+</html>
